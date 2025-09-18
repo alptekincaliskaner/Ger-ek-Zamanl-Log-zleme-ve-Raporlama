@@ -1,0 +1,5 @@
+Senaryo 6: Gerçek Zamanlı Log İzleme ve Raporlama
+• • logs tablosunu tasarlayın (user_id, timestamp, action, ip, status).
+• • Her 10 saniyede bir yeni log ekleyecek bir script simülasyonu yazın.
+• • SQL Server View ve Stored Procedure kullanarak log özetlerini çıkarın.
+• • Power BI, Grafana veya SSRS ile görsel dashboard hazırlayın.
